@@ -136,6 +136,25 @@ The dashboard consists of **3 interactive pages:**
 
 ---
 
+## 📊 Dashboard Preview
+
+### 1. Match Overview Dashboard
+
+![Match Overview Dashboard](dashboard1.png)
+
+---
+
+### 2. Batting Intelligence Dashboard
+
+![Batting Intelligence Dashboard](dashboard2.png)
+
+---
+
+### 3. Franchise Strategy Dashboard
+
+![Franchise Strategy Dashboard](dashboard3.png)
+
+---
 ## 🚀 How to Run
 
 ### SQL Notebook:
